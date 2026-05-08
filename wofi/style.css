@@ -1,0 +1,35 @@
+/* Contenedor Principal */
+window {
+    margin: 0px;
+    border: none;
+    background-color: rgba(20, 20, 20, 0.8); /* Fondo más oscuro pero muy transparente */
+    border-radius: 12px;                    /* Bordes suaves para un look moderno */
+    font-family: "Fira Code", monospace;
+    font-size: 16px;
+}
+
+#input {
+    margin: 10px;
+    border: none;
+    padding: 10px;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.05); /* Sutil contraste para el área de escritura */
+    border-radius: 8px;
+}
+
+#inner-box {
+    margin: 10px;
+    color: #e5e9f0; /* Un blanco suave (estilo Nord) */
+}
+
+/* Elemento seleccionado */
+#entry:selected {
+    background-color: rgba(255, 255, 255, 0.2); /* Azul Nord muy sutil y transparente */
+    border-radius: 6px;
+}
+
+/* Texto seleccionado */
+#text:selected {
+    color: rgba(255, 255, 255, 0.2);
+    font-weight: bold;
+}

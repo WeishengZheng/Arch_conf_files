@@ -1,0 +1,7 @@
+width=800
+height=300
+location=center
+show=drun
+prompt=Nothing
+filter_rate=100
+allow_images=true
